@@ -1,0 +1,85 @@
+# AlisverisX Apache Configuration
+# Enable URL Rewriting
+
+RewriteEngine On
+RewriteBase /
+
+# Force HTTPS (uncomment on production)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Force www (uncomment on production)
+# RewriteCond %{HTTP_HOST} !^www\. [NC]
+# RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [L,R=301]
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Cache static files
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>
+
+# Compress output
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json
+</IfModule>
+
+# Language redirects
+RewriteRule ^$ /index.php [L]
+
+# Static assets - serve directly
+RewriteRule ^assets/(.*)$ assets/$1 [L]
+RewriteRule ^icons/(.*)$ icons/$1 [L]
+RewriteRule ^manifest\.json$ manifest.json [L]
+RewriteRule ^sw\.js$ sw.js [L]
+
+# Language homepages
+RewriteRule ^(tr|en|de|es)/?$ $1/index.php [L]
+
+# Compare endpoint
+RewriteRule ^compare/?$ compare.php [L]
+
+# Tag pages
+RewriteRule ^(tr|en|de|es)/tag/([^/]+)/?$ tag.php?lang=$1&tag=$2 [L,QSA]
+
+# Tags list
+RewriteRule ^(tr|en|de|es)/tags/?$ tags.php?lang=$1 [L,QSA]
+
+# Recent pages
+RewriteRule ^(tr|en|de|es)/recent/?$ recent.php?lang=$1 [L,QSA]
+
+# Static pages
+RewriteRule ^(tr|en|de|es)/privacy/?$ $1/privacy.php [L]
+RewriteRule ^(tr|en|de|es)/about/?$ $1/about.php [L]
+RewriteRule ^(tr|en|de|es)/contact/?$ $1/contact.php [L]
+
+# Result pages (view.php handles these)
+RewriteRule ^(tr|en|de|es)/([^/]+)/?$ view.php [L]
+
+# Prevent directory listing
+Options -Indexes
+
+# Deny access to sensitive files
+<FilesMatch "\.(json|xml|txt)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+# Allow access to manifest.json and sw.js
+<FilesMatch "^(manifest\.json|sw\.js)$">
+    <IfModule mod_authz_core.c>
+        Require all granted
+    </IfModule>
+</FilesMatch>
