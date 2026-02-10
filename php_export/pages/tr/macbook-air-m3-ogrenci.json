@@ -1,0 +1,36 @@
+{
+  "id": "demo-2",
+  "slug": "macbook-air-m3-ogrenci",
+  "product": "MacBook Air M3",
+  "usage": "Universite ogrencisi icin",
+  "lang": "tr",
+  "title": "MacBook Air M3 — Universite ogrencisi icin",
+  "competitors": ["Dell XPS 13", "Lenovo ThinkPad X1 Carbon", "ASUS ZenBook 14", "HP Spectre x360"],
+  "comparisons": [
+    {
+      "criterion": "Tasinabilirlik",
+      "main_advantage": "1.24kg agirlik ile canta dostu",
+      "competitor_advantage": "Dell XPS 13 daha kompakt tasarim"
+    },
+    {
+      "criterion": "Batarya",
+      "main_advantage": "18 saat batarya omru ile gun boyu kullanim",
+      "competitor_advantage": "ThinkPad hizli sarj ozelligi ile 1 saatte %80"
+    },
+    {
+      "criterion": "Performans",
+      "main_advantage": "M3 cip ile sorunsuz coklu gorev",
+      "competitor_advantage": "HP Spectre x360 dokunmatik ekran avantaji"
+    },
+    {
+      "criterion": "Fiyat",
+      "main_advantage": "Egitim indirimi ile uygun fiyat",
+      "competitor_advantage": "ASUS ZenBook 14 daha uygun baslangic fiyati"
+    }
+  ],
+  "summary": "MacBook Air M3 universite ogrencileri icin ideal. Uzun batarya omru, hafif tasarim ve guvenilir performans sunuyor. Windows tercih edenler icin Dell XPS 13 iyi bir alternatif.",
+  "tags": ["macbook", "laptop", "ogrenci", "universite", "apple"],
+  "created_at": "2026-01-14T14:30:00Z",
+  "share_text": "MacBook Air M3 — Universite ogrencisi icin\n\nMacBook Air M3 universite ogrencileri icin ideal.\n\nDetaylar: https://www.alisverisx.com/tr/macbook-air-m3-ogrenci",
+  "share_url": "https://www.alisverisx.com/tr/macbook-air-m3-ogrenci"
+}

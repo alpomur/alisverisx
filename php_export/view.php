@@ -78,7 +78,7 @@ if (config('analytics.enabled')) {
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     
     <title><?php echo htmlspecialchars($pageData['title']); ?> | AlisverisX</title>
-    <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/styles.css">
+    <link rel="stylesheet" href="/assets/styles.css">
     
     <?php echo $analyticsCode; ?>
 </head>
@@ -235,6 +235,6 @@ if (config('analytics.enabled')) {
         </div>
     </footer>
     
-    <script src="<?php echo $baseUrl; ?>/assets/app.js"></script>
+    <script src="/assets/app.js"></script>
 </body>
 </html>
