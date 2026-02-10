@@ -8,7 +8,6 @@ require_once __DIR__ . '/../includes/language.php';
 
 Language::init('tr');
 $config = Config::getInstance();
-$baseUrl = config('site.baseUrl');
 $lang = 'tr';
 
 // Load popular tags
@@ -67,10 +66,10 @@ HTML;
     
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="<?php echo $baseUrl; ?>/tr/">
+    <meta property="og:url" content="https://www.alisverisx.com/tr/">
     <meta property="og:title" content="<?php echo htmlspecialchars(t('site_title')); ?>">
     <meta property="og:description" content="<?php echo htmlspecialchars(t('site_description')); ?>">
-    <meta property="og:image" content="<?php echo $baseUrl; ?>/assets/share-image.jpg">
+    <meta property="og:image" content="https://www.alisverisx.com/assets/share-image.jpg">
     <meta property="og:site_name" content="AlisverisX">
     
     <!-- Twitter -->
@@ -79,16 +78,16 @@ HTML;
     <meta name="twitter:description" content="<?php echo htmlspecialchars(t('site_description')); ?>">
     
     <!-- Canonical & hreflang -->
-    <link rel="canonical" href="<?php echo $baseUrl; ?>/tr/">
-    <link rel="alternate" hreflang="tr" href="<?php echo $baseUrl; ?>/tr/">
-    <link rel="alternate" hreflang="en" href="<?php echo $baseUrl; ?>/en/">
-    <link rel="alternate" hreflang="de" href="<?php echo $baseUrl; ?>/de/">
-    <link rel="alternate" hreflang="es" href="<?php echo $baseUrl; ?>/es/">
-    <link rel="alternate" hreflang="x-default" href="<?php echo $baseUrl; ?>/tr/">
+    <link rel="canonical" href="https://www.alisverisx.com/tr/">
+    <link rel="alternate" hreflang="tr" href="https://www.alisverisx.com/tr/">
+    <link rel="alternate" hreflang="en" href="https://www.alisverisx.com/en/">
+    <link rel="alternate" hreflang="de" href="https://www.alisverisx.com/de/">
+    <link rel="alternate" hreflang="es" href="https://www.alisverisx.com/es/">
+    <link rel="alternate" hreflang="x-default" href="https://www.alisverisx.com/tr/">
     
     <!-- PWA -->
-    <link rel="manifest" href="<?php echo $baseUrl; ?>/manifest.json">
-    <link rel="apple-touch-icon" href="<?php echo $baseUrl; ?>/icons/icon-192.png">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="AlisverisX">
     
@@ -98,7 +97,9 @@ HTML;
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     
     <title><?php echo htmlspecialchars(t('site_title')); ?> | AlisverisX</title>
-    <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/styles.css">
+    
+    <!-- CSS - Relative Path -->
+    <link rel="stylesheet" href="/assets/styles.css">
     
     <?php echo $analyticsCode; ?>
 </head>
@@ -267,7 +268,8 @@ HTML;
         </div>
     </footer>
     
-    <script src="<?php echo $baseUrl; ?>/assets/app.js"></script>
+    <!-- JavaScript - Relative Path -->
+    <script src="/assets/app.js"></script>
     <script>
         // Service Worker
         if ('serviceWorker' in navigator) {
