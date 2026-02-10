@@ -1,0 +1,27 @@
+{
+  "name": "AlisverisX",
+  "short_name": "AlisverisX",
+  "description": "AI Shopping Decision Assistant - Smart product comparison powered by AI",
+  "start_url": "/tr",
+  "display": "standalone",
+  "background_color": "#FDFDFD",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "utilities"],
+  "lang": "tr",
+  "dir": "ltr"
+}
