@@ -1,27 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
     <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <meta name="description" content="A product of emergent.sh" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <meta name="theme-color" content="#2563EB" />
+        <meta name="description" content="AI Shopping Decision Assistant - Yapay zeka destekli akilli alisveris kararlari. Urunleri karsilastir, dogru karari ver." />
+        <meta name="keywords" content="alisveris, karsilastirma, AI, yapay zeka, urun karsilastirma, shopping advisor" />
+        <meta name="author" content="alisverisx.com" />
+        
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.alisverisx.com/" />
+        <meta property="og:title" content="AlisverisX - AI Shopping Decision Assistant" />
+        <meta property="og:description" content="Yapay zeka destekli akilli alisveris kararlari. Urunleri karsilastir, dogru karari ver." />
+        <meta property="og:image" content="https://www.alisverisx.com/share-image.jpg" />
+        <meta property="og:site_name" content="AlisverisX" />
+        
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content="https://www.alisverisx.com/" />
+        <meta name="twitter:title" content="AlisverisX - AI Shopping Decision Assistant" />
+        <meta name="twitter:description" content="Yapay zeka destekli akilli alisveris kararlari. Urunleri karsilastir, dogru karari ver." />
+        <meta name="twitter:image" content="https://www.alisverisx.com/share-image.jpg" />
+        
+        <!-- Canonical -->
+        <link rel="canonical" href="https://www.alisverisx.com/" />
+        
+        <!-- hreflang for multi-language -->
+        <link rel="alternate" hreflang="tr" href="https://www.alisverisx.com/tr" />
+        <link rel="alternate" hreflang="en" href="https://www.alisverisx.com/en" />
+        <link rel="alternate" hreflang="de" href="https://www.alisverisx.com/de" />
+        <link rel="alternate" hreflang="es" href="https://www.alisverisx.com/es" />
+        <link rel="alternate" hreflang="x-default" href="https://www.alisverisx.com/tr" />
+        
+        <!-- PWA -->
+        <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+        <link rel="apple-touch-icon" href="%PUBLIC_URL%/icons/icon-192.png" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="apple-mobile-web-app-title" content="AlisverisX" />
+        
+        <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
-        <!--
-        manifest.json provides metadata used when your web app is installed on a
-        user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-        -->
-        <!--
-        Notice the use of %PUBLIC_URL% in the tags above.
-        It will be replaced with the URL of the `public` folder during the build.
-        Only files inside the `public` folder can be referenced from the HTML.
-
-        Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-        work correctly both with client-side routing and a non-root public URL.
-        Learn how to configure a non-root public URL by running `npm run build`.
-        -->
-        <title>Emergent | Fullstack App</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+        
+        <title>AlisverisX - AI Shopping Decision Assistant</title>
         <script src="https://assets.emergent.sh/scripts/emergent-main.js"></script>
         <!--
         These two scripts have been added for the Visual Edits, please do not edit or remove them
@@ -50,6 +74,20 @@
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
         <div id="root"></div>
+        <!-- Service Worker Registration -->
+        <script>
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function() {
+                    navigator.serviceWorker.register('/sw.js')
+                        .then(function(registration) {
+                            console.log('SW registered: ', registration);
+                        })
+                        .catch(function(registrationError) {
+                            console.log('SW registration failed: ', registrationError);
+                        });
+                });
+            }
+        </script>
         <!--
       This HTML file is a template.
       If you open it directly in the browser, you will see an empty page.
