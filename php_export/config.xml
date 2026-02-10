@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <!-- Site Settings -->
+    <site>
+        <name>AlisverisX</name>
+        <description>AI Shopping Decision Assistant</description>
+        <baseUrl>https://www.alisverisx.com</baseUrl>
+        <defaultLanguage>tr</defaultLanguage>
+        <supportedLanguages>
+            <lang code="tr">Turkce</lang>
+            <lang code="en">English</lang>
+            <lang code="de">Deutsch</lang>
+            <lang code="es">Espanol</lang>
+        </supportedLanguages>
+    </site>
+    
+    <!-- OpenAI Settings -->
+    <openai>
+        <api_key>YOUR_OPENAI_API_KEY_HERE</api_key>
+        <model>gpt-4o-mini</model>
+        <temperature>0.7</temperature>
+        <max_tokens>2000</max_tokens>
+    </openai>
+    
+    <!-- Analytics (Google Analytics 4) -->
+    <analytics>
+        <enabled>false</enabled>
+        <ga4_id>G-XXXXXXXXXX</ga4_id>
+    </analytics>
+    
+    <!-- Ads (Google AdSense) -->
+    <ads>
+        <enabled>false</enabled>
+        <adsense_id>ca-pub-XXXXXXXXXXXXXXXX</adsense_id>
+    </ads>
+    
+    <!-- Limits -->
+    <limits>
+        <max_tags_per_lang>100</max_tags_per_lang>
+        <max_recent_per_lang>100</max_recent_per_lang>
+        <rate_limit_requests>10</rate_limit_requests>
+        <rate_limit_window>60</rate_limit_window>
+    </limits>
+    
+    <!-- SEO -->
+    <seo>
+        <title_suffix> | AlisverisX</title_suffix>
+        <default_image>/assets/share-image.jpg</default_image>
+    </seo>
+</config>
