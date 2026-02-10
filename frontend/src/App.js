@@ -1,54 +1,56 @@
-import { useEffect } from "react";
-import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { ThemeProvider } from "./context/ThemeContext";
+import { LanguageProvider } from "./context/LanguageContext";
+import { Toaster } from "./components/ui/sonner";
+import Layout from "./components/Layout";
+import HomePage from "./pages/HomePage";
+import ResultPage from "./pages/ResultPage";
+import TagPage from "./pages/TagPage";
+import RecentPage from "./pages/RecentPage";
+import AllTagsPage from "./pages/AllTagsPage";
+import PrivacyPage from "./pages/PrivacyPage";
+import AboutPage from "./pages/AboutPage";
+import ContactPage from "./pages/ContactPage";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <ThemeProvider>
+      <LanguageProvider>
+        <BrowserRouter>
+          <Routes>
+            {/* Redirect root to default language */}
+            <Route path="/" element={<LanguageRedirect />} />
+            
+            {/* Language-specific routes */}
+            <Route path="/:lang" element={<Layout />}>
+              <Route index element={<HomePage />} />
+              <Route path="tag/:tagSlug" element={<TagPage />} />
+              <Route path="tags" element={<AllTagsPage />} />
+              <Route path="recent" element={<RecentPage />} />
+              <Route path="privacy" element={<PrivacyPage />} />
+              <Route path="about" element={<AboutPage />} />
+              <Route path="contact" element={<ContactPage />} />
+              <Route path=":slug" element={<ResultPage />} />
+            </Route>
+            
+            {/* Fallback */}
+            <Route path="*" element={<Navigate to="/tr" replace />} />
+          </Routes>
+        </BrowserRouter>
+        <Toaster position="bottom-center" />
+      </LanguageProvider>
+    </ThemeProvider>
   );
+}
+
+// Language redirect component
+function LanguageRedirect() {
+  const supportedLangs = ["tr", "en", "de", "es"];
+  const browserLang = navigator.language?.split("-")[0] || "tr";
+  const targetLang = supportedLangs.includes(browserLang) ? browserLang : "tr";
+  
+  return <Navigate to={`/${targetLang}`} replace />;
 }
 
 export default App;
