@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "name": "AlisverisX",
+    "mission": "Premium AI Shopping Decision Assistant",
+    "tone": "Objective, Intelligent, Premium, Minimal",
+    "aesthetic": "Swiss International Style meets Modern Tech",
+    "principles": [
+      "Clarity over Decoration",
+      "Direct Manipulation",
+      "Mobile-First Ergonomics",
+      "Intellectual Typography"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "700"],
+      "usage": "Use tight tracking (-0.02em) for large headings."
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Relaxed leading (1.6) for readability."
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
+  },
+  "colors": {
+    "theme_strategy": "System-based toggle (Light/Dark)",
+    "palette": {
+      "light": {
+        "background": "#FDFDFD",
+        "surface": "#FFFFFF",
+        "surface_subtle": "#F4F4F5",
+        "text_primary": "#09090B",
+        "text_secondary": "#52525B",
+        "border": "#E4E4E7",
+        "primary": "#2563EB",
+        "primary_foreground": "#FFFFFF"
+      },
+      "dark": {
+        "background": "#09090B",
+        "surface": "#18181B",
+        "surface_subtle": "#27272A",
+        "text_primary": "#FAFAFA",
+        "text_secondary": "#A1A1AA",
+        "border": "#27272A",
+        "primary": "#3B82F6",
+        "primary_foreground": "#FFFFFF"
+      }
+    },
+    "functional": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "highlight": "#3B82F6"
+    }
+  },
+  "layout_grid": {
+    "mobile": "1 column, 16px gutter, sticky bottom actions",
+    "tablet": "8 columns, 24px gutter",
+    "desktop": "12 columns, 32px gutter, max-width 1200px"
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full h-12 px-8 text-base font-semibold shadow-sm hover:translate-y-[-1px] transition-all",
+      "secondary": "rounded-full h-12 px-8 bg-secondary text-secondary-foreground hover:bg-secondary/80",
+      "ghost": "rounded-md px-4 hover:bg-accent hover:text-accent-foreground"
+    },
+    "inputs": {
+      "style": "h-14 rounded-xl bg-background border-input px-4 text-lg focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:border-primary transition-all shadow-sm",
+      "label_style": "text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 mb-2 block"
+    },
+    "cards": {
+      "style": "rounded-2xl border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow duration-200"
+    },
+    "comparison_cards": {
+      "layout": "Grid on desktop (3 cols), Carousel/Stack on mobile",
+      "winner_highlight": "Ring-2 ring-primary ring-offset-2 ring-offset-background"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "sm": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+      "md": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+      "glow": "0 0 20px -5px var(--primary)"
+    },
+    "radius": {
+      "default": "0.75rem",
+      "large": "1rem",
+      "full": "9999px"
+    },
+    "glassmorphism": "bg-background/80 backdrop-blur-md border-b border-border/50"
+  },
+  "image_assets": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1765046255517-412341954c4c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Abstract white wave texture for light mode hero",
+      "usage": "Use as a subtle background overlay with 5-10% opacity in light mode."
+    },
+    "dark_accent": {
+      "url": "https://images.unsplash.com/photo-1764437358284-4721473936f8?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Abstract teal geometric glow for dark mode",
+      "usage": "Use as a background accent or hero texture in dark mode with 20% opacity."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run `yarn add framer-motion` for layout transitions (AnimatePresence).",
+    "2. THEME: Use `next-themes` (already installed) for the light/dark toggle. Default to system.",
+    "3. ICONS: Use `lucide-react` (installed). Use stroke-width=1.5 for a premium thin look.",
+    "4. TOASTS: Use `sonner` (installed) for all notifications (e.g., 'Link copied').",
+    "5. CHARTS: Use `recharts` for any data visualization in comparisons (e.g., Score bars).",
+    "6. FONTS: Add the Google Fonts import to `index.css`.",
+    "7. UTILS: Ensure `cn` utility is used for class merging.",
+    "8. ROUTING: Use `react-router-dom` v7 logic.",
+    "9. ANIMATION: Use `tailwindcss-animate` for entry effects (e.g., `animate-in fade-in slide-in-from-bottom-4`)."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds unless specified.",
+    "Always add `data-testid` to interactive elements.",
+    "Ensure 4.5:1 contrast ratio for text.",
+    "Use 'Manrope' for all Headings (h1-h6).",
+    "Use 'Inter' for all Body text.",
+    "Mobile First: Design for 375px width first, then scale up."
+  ]
+}
