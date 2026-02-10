@@ -1,0 +1,41 @@
+{
+  "id": "demo-1",
+  "slug": "iphone-15-pro-gunluk-kullanim",
+  "product": "iPhone 15 Pro",
+  "usage": "Gunluk kullanim ve fotograf cekimi",
+  "lang": "tr",
+  "title": "iPhone 15 Pro — Gunluk kullanim ve fotograf cekimi",
+  "competitors": ["Samsung Galaxy S24 Ultra", "Google Pixel 8 Pro", "OnePlus 12", "Xiaomi 14 Ultra"],
+  "comparisons": [
+    {
+      "criterion": "Kamera Kalitesi",
+      "main_advantage": "ProRAW formati ve sinematik mod ile profesyonel cekimler",
+      "competitor_advantage": "Galaxy S24 Ultra 200MP sensoru ile daha fazla detay"
+    },
+    {
+      "criterion": "Performans",
+      "main_advantage": "A17 Pro islemci ile oyun ve uygulama performansi ust seviye",
+      "competitor_advantage": "OnePlus 12 Snapdragon 8 Gen 3 ile benzer performans daha uygun fiyata"
+    },
+    {
+      "criterion": "Batarya Omru",
+      "main_advantage": "Optimize edilmis iOS ile gun boyu kullanim",
+      "competitor_advantage": "Galaxy S24 Ultra 5000mAh ile daha uzun kullanim suresi"
+    },
+    {
+      "criterion": "Ekran",
+      "main_advantage": "ProMotion 120Hz ile akici deneyim",
+      "competitor_advantage": "Pixel 8 Pro daha parlak ekran sunuyor"
+    },
+    {
+      "criterion": "Fiyat/Performans",
+      "main_advantage": "Uzun sureli yazilim destegi ve deger koruma",
+      "competitor_advantage": "Xiaomi 14 Ultra benzer ozellikleri daha uygun fiyata sunuyor"
+    }
+  ],
+  "summary": "iPhone 15 Pro gunluk kullanim ve fotograf cekimi icin mukemmel bir tercih. iOS ekosistemi ve kamera kalitesi on planda. Ancak batarya ve fiyat/performans icin Samsung veya Xiaomi alternatifleri dusunulebilir.",
+  "tags": ["iphone", "akilli telefon", "fotograf", "ios", "apple"],
+  "created_at": "2026-01-15T10:00:00Z",
+  "share_text": "iPhone 15 Pro — Gunluk kullanim ve fotograf cekimi\n\niPhone 15 Pro gunluk kullanim ve fotograf cekimi icin mukemmel bir tercih.\n\nDetaylar: https://www.alisverisx.com/tr/iphone-15-pro-gunluk-kullanim",
+  "share_url": "https://www.alisverisx.com/tr/iphone-15-pro-gunluk-kullanim"
+}
